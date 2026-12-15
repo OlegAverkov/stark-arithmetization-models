@@ -1,0 +1,25 @@
+-----------C++---------------------:
+Valid mode:
+Input: [1, 1, 2, 3]
+Quotient D(x): 7*x + 1
+Remainder coefficients [x^3, x^2, x^1, x^0]: 0 0 0 0
+Remainder R(x): 0
+
+Invalid mode:
+Input: [1, 1, 2, 4]
+Quotient D(x): 8*x + 0
+Remainder coefficients [x^3, x^2, x^1, x^0]: 2 3 11 10
+Remainder R(x): 2*x^3 + 3*x^2 + 11*x + 1
+
+----------Magma--------------------:
+Valid mode:
+Input: [1, 1, 2, 3]
+Quotient D(x): 7*x + 1
+Remainder coefficients [x^3, x^2, x^1, x^0]: 0 0 0 0
+Remainder R(x): 0
+
+Invalid mode:
+Input: [1, 1, 2, 4]
+Quotient D(x): 8*x + 0
+Remainder coefficients [x^3, x^2, x^1, x^0]: 2 3 11 10
+Remainder R(x): 2*x^3 + 3*x^2 + 11*x + 1
